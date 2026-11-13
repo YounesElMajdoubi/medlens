@@ -1,0 +1,25 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      MEDLENS_QDRANT_URL: http://qdrant:6333
+    volumes: ["./data:/app/data"]
+    ports: ["8000:8000"]
+    depends_on: [qdrant]
+
+  ui:
+    build: .
+    command: ["streamlit", "run", "src/medlens/ui/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      MEDLENS_API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]
+
+volumes:
+  qdrant_data:

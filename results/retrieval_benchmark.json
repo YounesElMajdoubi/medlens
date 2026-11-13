@@ -1,0 +1,180 @@
+{
+  "n_questions": 1000,
+  "configs": {
+    "BM25": {
+      "recall@1": {
+        "mean": 0.896,
+        "ci_low": 0.877,
+        "ci_high": 0.914
+      },
+      "recall@5": {
+        "mean": 0.961,
+        "ci_low": 0.948,
+        "ci_high": 0.972
+      },
+      "recall@10": {
+        "mean": 0.968,
+        "ci_low": 0.957,
+        "ci_high": 0.979
+      },
+      "recall@20": {
+        "mean": 0.978,
+        "ci_low": 0.968,
+        "ci_high": 0.987
+      },
+      "mrr@10": {
+        "mean": 0.9232,
+        "ci_low": 0.9084,
+        "ci_high": 0.937
+      },
+      "ndcg@10": {
+        "mean": 0.9343,
+        "ci_low": 0.9206,
+        "ci_high": 0.9465
+      },
+      "latency_ms_p50": 0.8,
+      "latency_ms_p95": 1.6,
+      "cost_usd_per_query": 0.0
+    },
+    "Dense": {
+      "recall@1": {
+        "mean": 0.929,
+        "ci_low": 0.913,
+        "ci_high": 0.944
+      },
+      "recall@5": {
+        "mean": 0.983,
+        "ci_low": 0.974,
+        "ci_high": 0.99
+      },
+      "recall@10": {
+        "mean": 0.988,
+        "ci_low": 0.98,
+        "ci_high": 0.994
+      },
+      "recall@20": {
+        "mean": 0.992,
+        "ci_low": 0.986,
+        "ci_high": 0.997
+      },
+      "mrr@10": {
+        "mean": 0.953,
+        "ci_low": 0.9417,
+        "ci_high": 0.9638
+      },
+      "ndcg@10": {
+        "mean": 0.9618,
+        "ci_low": 0.9522,
+        "ci_high": 0.9708
+      },
+      "latency_ms_p50": 139.5,
+      "latency_ms_p95": 210.2,
+      "cost_usd_per_query": 0.0
+    },
+    "Hybrid (RRF)": {
+      "recall@1": {
+        "mean": 0.927,
+        "ci_low": 0.91,
+        "ci_high": 0.943
+      },
+      "recall@5": {
+        "mean": 0.982,
+        "ci_low": 0.973,
+        "ci_high": 0.989
+      },
+      "recall@10": {
+        "mean": 0.991,
+        "ci_low": 0.985,
+        "ci_high": 0.996
+      },
+      "recall@20": {
+        "mean": 0.993,
+        "ci_low": 0.987,
+        "ci_high": 0.998
+      },
+      "mrr@10": {
+        "mean": 0.9507,
+        "ci_low": 0.9384,
+        "ci_high": 0.9614
+      },
+      "ndcg@10": {
+        "mean": 0.9606,
+        "ci_low": 0.9508,
+        "ci_high": 0.9697
+      },
+      "latency_ms_p50": 127.6,
+      "latency_ms_p95": 150.8,
+      "cost_usd_per_query": 0.0
+    },
+    "Hybrid + rerank": {
+      "recall@1": {
+        "mean": 0.927,
+        "ci_low": 0.911,
+        "ci_high": 0.943
+      },
+      "recall@5": {
+        "mean": 0.977,
+        "ci_low": 0.967,
+        "ci_high": 0.986
+      },
+      "recall@10": {
+        "mean": 0.988,
+        "ci_low": 0.981,
+        "ci_high": 0.994
+      },
+      "recall@20": {
+        "mean": 0.993,
+        "ci_low": 0.987,
+        "ci_high": 0.998
+      },
+      "mrr@10": {
+        "mean": 0.9501,
+        "ci_low": 0.9387,
+        "ci_high": 0.9616
+      },
+      "ndcg@10": {
+        "mean": 0.9595,
+        "ci_low": 0.9497,
+        "ci_high": 0.9691
+      },
+      "latency_ms_p50": 3692.8,
+      "latency_ms_p95": 5608.7,
+      "cost_usd_per_query": 0.0
+    },
+    "Hybrid + rerank + LLM query/HyDE": {
+      "recall@1": {
+        "mean": 0.932,
+        "ci_low": 0.917,
+        "ci_high": 0.947
+      },
+      "recall@5": {
+        "mean": 0.98,
+        "ci_low": 0.971,
+        "ci_high": 0.988
+      },
+      "recall@10": {
+        "mean": 0.991,
+        "ci_low": 0.985,
+        "ci_high": 0.996
+      },
+      "recall@20": {
+        "mean": 0.995,
+        "ci_low": 0.99,
+        "ci_high": 0.999
+      },
+      "mrr@10": {
+        "mean": 0.9535,
+        "ci_low": 0.9429,
+        "ci_high": 0.9644
+      },
+      "ndcg@10": {
+        "mean": 0.9627,
+        "ci_low": 0.9537,
+        "ci_high": 0.9717
+      },
+      "latency_ms_p50": 15784.1,
+      "latency_ms_p95": 21218.7,
+      "cost_usd_per_query": 8.4e-05
+    }
+  }
+}
