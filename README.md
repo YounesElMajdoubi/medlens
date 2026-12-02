@@ -1,6 +1,6 @@
 # 🔬 MedLens — RAG agentique et auto-correctif sur la littérature biomédicale
 
-[![CI](https://github.com/<votre-compte>/medlens/actions/workflows/ci.yml/badge.svg)](https://github.com/<votre-compte>/medlens/actions)
+[![CI](https://github.com/YounesElMajdoubi/medlens/actions/workflows/ci.yml/badge.svg)](https://github.com/YounesElMajdoubi/medlens/actions)
 ![Python](https://img.shields.io/badge/python-3.10%E2%80%933.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -100,7 +100,7 @@ Le jeu de test (300 questions, graine fixe) n'a servi qu'aux mesures finales.
 ## Démarrage rapide
 
 ```bash
-git clone https://github.com/<votre-compte>/medlens && cd medlens
+git clone https://github.com/YounesElMajdoubi/medlens && cd medlens
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[all]"            # CPU ; ajoutez MEDLENS_DEVICE=cuda ou mps si dispo
 cp .env.example .env               # renseignez DEEPSEEK_API_KEY
